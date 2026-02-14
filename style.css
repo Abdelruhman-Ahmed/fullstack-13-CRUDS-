@@ -1,0 +1,192 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* font-family: 'Segoe UI', Tahoma, sans-serif; */
+}
+
+.container{
+  min-height: 100vh;
+  background: linear-gradient(135deg,rgb(0, 0, 89),rgb(0, 0, 164));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+  padding: 30px 0;
+}
+
+form{
+  background: white;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 25px;
+  border-radius: 15px;
+  width: 75%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+}
+
+form label{
+  font-weight: 600;
+  color: #444;
+}
+form label:after{
+  content: ':';
+}
+
+form input{
+  height: 40px;
+  padding: 0 12px;
+  border-radius: 8px;
+  border: 2px solid #ddd;
+  outline: none;
+  transition: 0.3s;
+}
+
+form input:focus{
+  border-color: blue;
+}
+
+form button{
+  margin: 15px auto 0;
+  padding: 12px 25px;
+  border-radius: 10px;
+  border: none;
+  color: white;
+  background: linear-gradient(135deg,rgb(0, 0, 89),rgb(0, 0, 164));
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+form button:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+}
+
+.tableContainer{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+.tableContainer .search{
+  width: 50%;
+}
+
+.tableContainer input{
+  height: 40px;
+  padding: 0 12px;
+  font-size: 16px;
+  width: 100%;
+  border-radius: 8px;
+  border: 2px solid #ccc;
+  outline: none;
+  transition: 0.3s;
+}
+
+.tableContainer input:focus{
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+  border-color: blue;
+}
+
+table{
+  width: 85%;
+  border-collapse: collapse;
+  overflow: hidden;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+}
+
+table *{
+  padding: 15px;
+  text-align: center;
+}
+
+table th{
+  background: blue;
+  color: white;
+  font-size: 18px;
+}
+
+table td{
+  background-color: rgb(200, 200, 200);
+}
+
+table tr:nth-child(even) td{
+  background-color: white;
+}
+
+table button{
+  padding: 8px 14px;
+  background-color: blue;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  border: none;
+  transition: 0.3s;
+  margin: 0 auto;
+}
+
+table button:hover{
+  background-color: blue;
+  transform: scale(1.1);
+}
+
+table .del{
+  background-color: red;
+}
+table .del:hover{
+  box-shadow: 0 0px 15px rgba(220, 20, 60, 0.7);
+  background-color: red;
+
+}
+
+/* ===== DELETE ALL ===== */
+
+#deleteAll{
+  background: linear-gradient(135deg,red,orange);
+  color: white;
+  border-radius: 10px;
+  width: 50%;
+  padding: 15px 0;
+  cursor: pointer;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+#deleteAll:hover{
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(255, 0, 0, 0.7);
+}
+
+.search{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+#searchBtns{
+  display: none;
+  gap: 15px;
+}
+
+.search button{
+  padding: 8px 14px;
+  background-color: blue;
+  color: white;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search button:hover{
+  background: linear-gradient(135deg,rgb(0, 0, 160),rgb(0, 0, 200));
+  transform: translateY(-2px);
+}
